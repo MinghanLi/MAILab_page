@@ -331,6 +331,18 @@ a {
   }
 }
 
+.news-tag-paper {
+  color: #c62828;
+}
+
+.news-tag-service {
+  color: #1f5fbf;
+}
+
+.news-tag-funding {
+  color: #2e7d32;
+}
+
 .timeline-demo {
   display: block;
   width: 100%;
