@@ -325,8 +325,19 @@ a {
   border-radius: 18px;
 }
 
-.timeline-item-featured {
-  grid-column: 1 / -1;
+@media (min-width: 921px) {
+  .timeline-item-wide {
+    grid-column: span 2;
+  }
+}
+
+.timeline-demo {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
 }
 
 .timeline-copy {
